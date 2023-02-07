@@ -16,7 +16,7 @@
   <li>유저가 고른 이미지에서 등장한 상품 중 소파, 선반처럼 유저의 취향이 반영되어 있는 상품에 대해서 유저의 Default 데이터로 활용</li>
 </ul>
 <img width="800" alt="회원가입-기존" src="https://user-images.githubusercontent.com/111856748/217170404-5d5e067e-527c-42bc-8903-4206e563bf00.png">
-<img width="915" alt="스크린샷 2023-02-07 오후 4 09 03" src="https://user-images.githubusercontent.com/111856748/217172761-0c947e14-1dc0-4653-bbd7-95d437c82fec.png">
+<img width="915" alt="스크린샷 2023-02-07 오후 4 09 03" src="https://user-images.githubusercontent.com/111856748/217172761-0c947e14-1dc0-4653-bbd7-95d437c82fec.png">{: width="100",height="100"}
 <br/>
 기존 방식과 발생한 문제에 대해서 여기에 기술
 
