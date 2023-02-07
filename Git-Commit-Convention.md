@@ -14,6 +14,8 @@ Rename | 파일 또는 폴더명 변경
 Remove | 파일 삭제
 Chore | 기타 작업
 
+---
+
 # :round_pushpin: How we follow convention
 
 Team RAYN은 실제 깃 커밋에 컨벤션을 적용하여 사용하였습니다!  
