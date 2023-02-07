@@ -3,6 +3,8 @@
 Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코딩 컨벤션을 설정하였습니다!  
 코딩 컨벤션은 **코드 컨벤션**과 **코멘트 컨벤션**으로 나뉘어집니다.  
 
+---
+
 # :notebook: Code Convention
 
 * 파이썬을 사용함으로, 함수명/변수명은 [스네이크 케이스](https://en.wikipedia.org/wiki/Snake_case)로 작성합니다.
@@ -15,6 +17,8 @@ Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코
     pip install black
     pip install isort
     ````
+
+---
 
 # :speech_balloon: Comment Convention
 
@@ -35,6 +39,8 @@ Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코
 - Returns에는 output에 대한 타입과 설명을 작성합니다.
 - 팀원이 주석을 읽고 내용을 쉽게 이해할 수 있도록 친절하게 작성합니다.
 
+---
+
 # :books: How we follow convention
 
 <p>
@@ -42,6 +48,8 @@ Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코
 </p>
 
 개발 과정에서 코드 컨벤션 및 코멘트 컨벤션을 따르면서 협업을 진행하였습니다!
+
+---
 
 ## Reference
 
