@@ -24,5 +24,5 @@
 
 # :compass: Convention
 
-- [팀 컨벤션](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/팀-컨벤션)
+- [팀 컨벤션](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Convention)
 
