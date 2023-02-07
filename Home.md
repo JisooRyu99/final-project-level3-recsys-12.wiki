@@ -8,7 +8,7 @@
 
 # :100: Trouble Shooting
 
-- [문제 해결 과정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/문제-해결-과정)
+- [문제 해결 과정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Trouble-Shooting)
 
 # :airplane: Todo List
 
