@@ -23,3 +23,11 @@ feat/back
 test/inference
 test/login
 ```
+
+## :palm_tree: How we follow convention
+
+<p>
+<img src="https://user-images.githubusercontent.com/67851701/217251960-838b83cf-15ea-44a7-8fcc-b0ba9d3a8968.png" width="300">
+</p>
+
+Branch Naming Convention을 따르면서 github를 이용한 협업을 진행하였습니다!
