@@ -1,4 +1,4 @@
-# Team RAYN의 Git Commit Convention
+# :pushpin: Team RAYN의 Git Commit Convention
 
 Team RAYN은 팀원의 깃 커밋을 간결하고 정확하게 이해하는 것이 협업에 도움이 된다고 판단하여 Git Commit Convention을 설정하였습니다!  
 | 커밋 유형 | 의미 |
@@ -14,7 +14,7 @@ Rename | 파일 또는 폴더명 변경
 Remove | 파일 삭제
 Chore | 기타 작업
 
-# How we follow convention
+# :round_pushpin: How we follow convention
 
 Team RAYN은 실제 깃 커밋에 컨벤션을 적용하여 사용하였습니다!  
 <p>
