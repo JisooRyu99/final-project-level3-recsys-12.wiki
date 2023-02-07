@@ -3,7 +3,7 @@
 Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코딩 컨벤션을 설정하였습니다!  
 코딩 컨벤션은 **코드 컨벤션**과 **코멘트 컨벤션**으로 나뉘어집니다.  
 
-## :notebook: Code Convention
+# :notebook: Code Convention
 
 * 파이썬을 사용함으로, 함수명/변수명은 [스네이크 케이스](https://en.wikipedia.org/wiki/Snake_case)로 작성합니다.
 * 클래스명은 [카멜 케이스](https://en.wikipedia.org/wiki/Camel_case)로 작성합니다.
@@ -16,7 +16,7 @@ Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코
     pip install isort
     ````
 
-## :speech_balloon: Comment Convention
+# :speech_balloon: Comment Convention
 
 <p>
 <img src="https://user-images.githubusercontent.com/67851701/217250429-f6a75c6e-8ed2-4f1b-b8bc-8035912c3141.png" width="600">
