@@ -1,6 +1,6 @@
 # :computer: Project
 
-- [프로젝트](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트)
+- [추후 작업 예정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트)
 
 # :satellite: Tech Talks
 
