@@ -1,4 +1,4 @@
-# :computer:Project
+# :computer: Project
 
 - [프로젝트](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트)
 
