@@ -20,7 +20,7 @@
 
 # :ok_person: Cooperation
 
-- [Team RAYN의 협업 방식](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Team-RAYN의-협업-방식)
+- [Team RAYN의 협업 방식](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Cooperation)
 
 # :compass: Convention
 
