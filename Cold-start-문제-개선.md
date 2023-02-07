@@ -5,7 +5,7 @@
 
 # 기존 방식
 <details>
-    <summary>기존 방식 보기</summary>
+    <summary>기존 방식</summary>
     <ul>
         <p>저희는 새로운 유저에 대한 추론 데이터셋을 다음과 같이 구성했습니다.</p>
         <li>
@@ -29,7 +29,7 @@
 </details>
 <details>
     <summary>기존 방식의 문제점</summary>
-    <p>기존 방식에선 스타일이라는 라벨을 통해 보여지는 이미지를 구분했습니다. 뭐가 문제일까요?<p>
+    <p>기존 방식에선 스타일이라는 라벨을 통해 보여지는 이미지를 구분했습니다. 뭐가 문제였을까요?<p>
     <img width="600" alt="스타일별개수" src="https://user-images.githubusercontent.com/111856748/217194439-c2ec0f80-d784-410f-8830-8e7ead9a0642.png">
     <p>스타일 라벨 별 데이터 분포가 고르지 못한것을 볼 수 있습니다. 이러한 불균형을 포함한 데이터를 신뢰하긴 힘들어 보입니다.</p>
     <img height="250" alt="내추럴이미지" src="https://user-images.githubusercontent.com/111856748/217195763-138bf3f5-0219-477d-916e-fb93159ea4e5.jpg">
