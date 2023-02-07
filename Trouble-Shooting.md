@@ -4,4 +4,4 @@
 
 - [Node와 Ubuntu의 버전 이슈](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Node와-Ubuntu의-버전-이슈)  
 - [99.97의 Sparsity 줄이기](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/99.97의-Sparsity-줄이기)
-- [개발 과정에서 데이터베이스가 해킹당했습니다](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/개발-과정에서-데이터베이스가-해킹당했습니다)
+- [개발 과정에서 DB가 해킹당했습니다](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/개발-과정에서-데이터베이스가-해킹당했습니다)
