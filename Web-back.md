@@ -1,3 +1,8 @@
+> front와 back 사이에 요청을 주고 받으려면 사이트간 HTTP 요청을 허용해야한다.<br/>
+해주지 않았을 경우 아래와 같은 오류가 나타난다.
+<p align="center"><img src="https://user-images.githubusercontent.com/90206705/217190275-9e39161c-7a78-468d-9e4e-454b0c962ba2.png"></p>
+
+
 # Cross-Origin Resource Sharing (CORS)
 
 `CORS`란 추가 HTTP 헤더를 사용하여, 한 출처에서 실행 중인 웹 애플리케이션이 다른 출처의 선택한 자원에 접근할 수 있는 권한을 부여하도록 브라우저에 알려주는 체제 (출처 : MOZILLA)
