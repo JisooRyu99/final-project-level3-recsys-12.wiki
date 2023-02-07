@@ -4,7 +4,11 @@
 
 ### SOP (Same Origin Policy)
 다른 출처의 리소스를 사용하는 것에 제한 하는 보안 방식
+- 하나의 출처(Origin)에서 로드된 자원(문서나 스크립트)이 호스트나 프로토콜, 포트번호가 일치하지 않는 자원과 상호작용 하지 못하도록 요청 발생을 제한하고, 동일 출처(Same Origin)에서만 접근이 가능한 정책
+
 ### CORS 정책
+![CORS 정책](https://user-images.githubusercontent.com/90206705/217184193-414b605b-fae5-49a4-8e79-5e08ca89a550.jpeg)
+- CORS라는 방어막이 존재하기 때문에 안전하게 리소스를 가져올 수 있음
 
 ### FastAPI에서 CORS 제어
 
