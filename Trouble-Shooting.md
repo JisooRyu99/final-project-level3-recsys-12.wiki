@@ -1,0 +1,6 @@
+# :100: Trouble Shooting
+
+프로젝트 진행 중 마주하였던 다양한 문제들의 해결 과정입니다!  
+
+- [Node와 Ubuntu의 버전 이슈](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Node와-Ubuntu의-버전-이슈)  
+- [99.97의 Sparsity 줄이기](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/99.97의-Sparsity-줄이기)
