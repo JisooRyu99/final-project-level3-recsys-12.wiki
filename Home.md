@@ -4,7 +4,7 @@
 
 # :satellite: Tech Talks
 
-- [기술 공유](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/기술-공유)
+- [기술 공유](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Tech-Talks)
 
 # :100: Trouble Shooting
 
