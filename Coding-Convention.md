@@ -35,7 +35,7 @@ Team RAYN은 팀원의 코드를 쉽게 이해하고 관리할 수 있도록 코
 - Returns에는 output에 대한 타입과 설명을 작성합니다.
 - 팀원이 주석을 읽고 내용을 쉽게 이해할 수 있도록 친절하게 작성합니다.
 
-## How we follow convention
+## :books: How we follow convention
 
 <p>
 <img src="https://user-images.githubusercontent.com/67851701/217251191-6ec9e5e7-bfe5-43e2-b44b-4b5547776aeb.png" width="400">
