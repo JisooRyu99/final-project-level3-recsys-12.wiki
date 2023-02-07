@@ -24,7 +24,7 @@ test/inference
 test/login
 ```
 
-## :palm_tree: How we follow convention
+# :palm_tree: How we follow convention
 
 <p>
 <img src="https://user-images.githubusercontent.com/67851701/217251960-838b83cf-15ea-44a7-8fcc-b0ba9d3a8968.png" width="300">
