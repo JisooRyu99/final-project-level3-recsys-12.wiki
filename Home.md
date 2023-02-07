@@ -12,7 +12,7 @@
 
 # :airplane: Todo List
 
-- [프로젝트의 미래](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트의-미래)
+- [프로젝트의 미래](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Todo-List)
 
 # :atom: Tips
 
