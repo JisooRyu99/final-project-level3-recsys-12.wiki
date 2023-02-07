@@ -16,7 +16,7 @@
 
 # :crystal_ball: Tips
 
-- [Team RAYN이 사용하던 Tips](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Team-RAYN이-사용하던-Tips)
+- [Team RAYN이 사용하던 Tips](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Tips)
 
 # :ok_person: Cooperation
 
