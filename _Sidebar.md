@@ -1,6 +1,14 @@
 # :computer: Project
 
 - [추후 작업 예정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트)
+- [프로젝트 소개](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트-소개)
+- [프로젝트 개발 일정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트-개발-일정)
+- [데이터](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/데이터)
+- [모델](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/모델)
+- [Cold-start-문제-개선](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Cold-start-문제-개선)
+- [UI&UX](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/UI&UX)
+- [API-명세서](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/API-명세서)
+
 
 # :satellite: Tech Talks
 
