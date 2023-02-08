@@ -1,0 +1,2 @@
+- [Airflow 환경설정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Airflow-환경설정)
+- [Airflow 에러 해결](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/Airflow-에러-해결)
