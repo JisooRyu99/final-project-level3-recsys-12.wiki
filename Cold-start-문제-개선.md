@@ -43,7 +43,7 @@
     <h2>해결해야 할 문제를 정의하면 다음과 같습니다.</h2><br>
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/111856748/217493363-128ebc70-647f-411f-876f-6e7f1be3f477.png">
     <ul>
-        <li>사람이 등장하면 시선이 분산됩니다. 필터링을 진행하겠습니다.</li>
+        <li>사람이나 화장실같이 인테리어를 잘 나타내지 않는 이미지는 Noise입니다.</li>
         <li>스타일이 아닌 다른 방법으로 이미지를 나누어 봅시다.</li>
     </ul>
 </details>
@@ -52,9 +52,9 @@
 # 해결과정
 <details>
     <summary style="color:#fff5b1; font-size:18px">해결 과정 보기</summary><br>
-    <h1>1. YOLO 적용기</h1>
+    <h1>1. Denoising</h1>
     <p>
-        욜로 설명
+        앞서 
     </p>
     <h1>2. Image Vectorization</h1>
     <p>
