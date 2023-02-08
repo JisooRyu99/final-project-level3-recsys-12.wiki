@@ -1,6 +1,5 @@
 # :computer: Project
 
-- [추후 작업 예정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트)
 - [프로젝트 소개](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트-소개)
 - [프로젝트 개발 일정](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/프로젝트-개발-일정)
 - [데이터](https://github.com/boostcampaitech4lv23recsys2/final-project-level3-recsys-12/wiki/데이터)
