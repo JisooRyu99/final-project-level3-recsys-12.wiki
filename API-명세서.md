@@ -5,6 +5,6 @@
 |/login|로그인 시 사용|
 |/card|회원가입에 필요한 이미지|
 |/signup|회원가입|
-|/member|DB에 회원 정보 저장|
+|/member|DB에 신규 유저 저장|
 |/item/{item_id}|item_id에 해당하는 아이템 정보|
-|/mypage|마이페이지에 좋아요 누른 아이템 모아보기|
+|/mypage|마이페이지에서 좋아요 누른 아이템 모아보기|
