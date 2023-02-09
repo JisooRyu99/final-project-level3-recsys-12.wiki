@@ -1,7 +1,7 @@
 # :mrs_claus: Intro
 
 - [:mrs_claus: Intro](#-mrs_claus--intro)
-- [:label: Labels](#-labels)
+- [:label: Labels](#-label--labels)
 - [:flags: Milestone](#-flags--milestone)
 - [:speaker: Issue](#-speaker--issue)
   * [Github Issue](#github-issue)
