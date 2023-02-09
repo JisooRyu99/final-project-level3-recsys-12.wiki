@@ -1,10 +1,10 @@
 # Contents
-- [:receipt: Team RAYN의 노션 사용기](#-receipt--team-rayn--------)
-  * [:angel: 기술 공유](#-angel-------)
-  * [:wave: 우리들의 약속](#-wave---------)
-  * [:diamond_shape_with_a_dot_inside: 작고 소중한 Tips](#-diamond-shape-with-a-dot-inside---------tips)
-  * [:hourglass_flowing_sand: 일정 관리](#-hourglass-flowing-sand-------)
-  * [:raised_back_of_hand: 소통](#-raised-back-of-hand----)
+- [:receipt: Team RAYN의 노션 사용기](#receipt-Team-RAYN의-노션-사용기)
+  * [:angel: 기술 공유](#angel-기술-공유)
+  * [:wave: 우리들의 약속](#wave-우리들의-약속)
+  * [:diamond_shape_with_a_dot_inside: 작고 소중한 Tips](#diamond_shape_with_a_dot_inside-작고-소중한-Tips)
+  * [:hourglass_flowing_sand: 일정 관리](#hourglass_flowing_sand-일정-관리)
+  * [:raised_back_of_hand: 소통](#raised_back_of_hand-소통)
 
 # :receipt: Team RAYN의 노션 사용기
 
