@@ -50,6 +50,15 @@ dev 브랜치를 운용하는 전략이 필요하다고 생각했습니다.
 
 ---
 
+# :bar_chart: Our Git Graph
+
+Branch 전략을 적용한 Team RAYN의 나만의집 프로젝트의 Git Graph는 다음과 같습니다!  
+<p>
+<img src="https://user-images.githubusercontent.com/67851701/217730239-d984b3cd-9915-452c-8894-28cda6f6e29f.png" width="400">
+</p>
+
+---
+
 # Reference
 
 [우린 Git-flow를 사용하고 있어요 | 우아한형제들 기술블로그](https://techblog.woowahan.com/2553/)
