@@ -1,6 +1,6 @@
 # :mrs_claus: Intro
 
-- [:mrs_claus: Intro](#-mrs-claus--intro)
+- [:mrs_claus: Intro](#-intro)
 - [:label: Labels](#-label--labels)
 - [:flags: Milestone](#-flags--milestone)
 - [:speaker: Issue](#-speaker--issue)
