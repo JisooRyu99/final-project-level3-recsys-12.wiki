@@ -1,13 +1,13 @@
 # :mrs_claus: Intro
 
-- [:mrs_claus: Intro](#-mrs_claus--intro)
-- [:label: Labels](#-label--labels)
-- [:flags: Milestone](#-flags--milestone)
-- [:speaker: Issue](#-speaker--issue)
+- [:mrs_claus: Intro](#mrs_claus-intro)
+- [:label: Labels](#label-labels)
+- [:flags: Milestone](#flags-milestone)
+- [:speaker: Issue](#speaker-issue)
   * [Github Issue](#github-issue)
   * [How to use Github Issue](#how-to-use-github-issue)
   * [How we use Github Issue](#how-we-use-github-issue)
-- [:fishing_pole_and_fish: Pull Request](#-fishing-pole-and-fish--pull-request)
+- [:fishing_pole_and_fish: Pull Request](#fishing_pole_and_fish-pull-request)
   * [Pull Request](#pull-request)
   * [How to write Pull Request](#how-to-write-pull-request)
   * [How we use Pull Request](#how-we-use-pull-request)
